@@ -1,0 +1,94 @@
+:root {
+  --main-bg: #0f2a43;
+  --main-color: #f5f9ff;
+  --button-bg: #c62839;
+  --button-color: #ffffff;
+  --input-bg: #e8f1fa;
+  --input-color: #0f2a43;
+  --card-bg: #f8fbff;
+  --card-color: #0f2a43;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--main-bg);
+  color: var(--main-color);
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 10% 25%, #fff 2px, transparent 3px),
+    radial-gradient(circle at 35% 60%, #fff 1.5px, transparent 2.5px),
+    radial-gradient(circle at 45% 30%, #fff 2.5px, transparent 3.5px),
+    radial-gradient(circle at 70% 80%, #fff 1.5px, transparent 2.5px),
+    radial-gradient(circle at 99% 90%, #fff 3px, transparent 3px);
+  background-size: 250px 250px;
+  animation: snow 14s linear infinite;
+}
+
+@keyframes snow {
+  to {
+    background-position: 0 250px;
+  }
+}
+.garland {
+  height: 16px;
+  margin-bottom: 1rem;
+  background:
+    radial-gradient(circle at 10px 8px, #ff4d4d 5px, transparent 6px) 0 0 / 60px
+      16px repeat-x,
+    radial-gradient(circle at 30px 8px, #ff4de4 5px, transparent 6px) 0 0 / 60px
+      16px repeat-x,
+    radial-gradient(circle at 50px 8px, #4dff88 5px, transparent 6px) 0 0 / 60px
+      16px repeat-x;
+  animation: twinkle 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+input,
+button,
+textarea {
+  color: inherit;
+  font-family: inherit;
+  background: inherit;
+}
+
+.mealList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.mealCard {
+  /* display: flex; */
+  border: 1px solid var(--card-color);
+  border-radius: 1rem;
+  background-color: var(--card-bg);
+  overflow: hidden;
+  transition: all ease 0.4s;
+  color: var(--card-color);
+}
+.mealCard:hover {
+  transform: scale(1.01);
+  background-color: var(--button-bg);
+}
+
+.mealImage {
+  width: 100%;
+}

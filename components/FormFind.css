@@ -1,0 +1,15 @@
+.inputFind {
+  background-color: var(--input-bg);
+  color: var(--input-color);
+  width: 50vw;
+  height: 2rem;
+  margin: 2rem auto;
+}
+.buttonFind {
+  color: var(--button-color);
+  background-color: var(--button-bg);
+  width: 3rem;
+  height: 2rem;
+
+  border-radius: 10%;
+}
